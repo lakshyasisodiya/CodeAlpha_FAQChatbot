@@ -1,0 +1,541 @@
+[
+  {
+    "question": "What is Artificial Intelligence (AI)?",
+    "answer": "Artificial Intelligence (AI) is a field of computer science that builds systems able to perform tasks that usually require human intelligence. Examples include understanding language, recognizing images, making recommendations, and solving problems.",
+    "keywords": [
+      "AI meaning",
+      "intelligent machines",
+      "human intelligence",
+      "artificial intelligence definition"
+    ],
+    "examples": [
+      "Explain AI",
+      "Define artificial intelligence",
+      "What do you mean by AI?"
+    ]
+  },
+  {
+    "question": "What is Machine Learning (ML)?",
+    "answer": "Machine Learning is a branch of AI in which computers learn patterns from data and use those patterns to make predictions or decisions. Instead of writing every rule manually, developers train a model using examples.",
+    "keywords": [
+      "ML meaning",
+      "learning from data",
+      "machine learning definition",
+      "prediction model"
+    ],
+    "examples": [
+      "What does ML mean?",
+      "Explain machine learning",
+      "How do machines learn?"
+    ]
+  },
+  {
+    "question": "What is the difference between AI and Machine Learning?",
+    "answer": "AI is the broader idea of making machines perform intelligent tasks. Machine Learning is one approach within AI that enables systems to learn patterns from data. In simple terms, all machine learning is part of AI, but not all AI uses machine learning.",
+    "keywords": [
+      "AI vs ML",
+      "difference artificial intelligence machine learning",
+      "AI compared with ML"
+    ],
+    "examples": [
+      "AI and ML difference",
+      "Are AI and machine learning same?",
+      "Compare AI with ML"
+    ]
+  },
+  {
+    "question": "What is Deep Learning?",
+    "answer": "Deep Learning is a part of Machine Learning that uses neural networks with multiple layers. These networks can learn complex patterns from large amounts of data and are used in areas such as image recognition, speech processing, and language models.",
+    "keywords": [
+      "deep neural networks",
+      "multiple layers",
+      "deep learning definition"
+    ],
+    "examples": [
+      "Explain deep learning",
+      "What are deep neural networks?"
+    ]
+  },
+  {
+    "question": "What is a dataset?",
+    "answer": "A dataset is an organized collection of data used for analysis or for training and evaluating machine learning models. It may contain rows and columns, images, audio, text, or other types of information.",
+    "keywords": [
+      "data collection",
+      "training data",
+      "dataset meaning"
+    ],
+    "examples": [
+      "Define dataset",
+      "What is training data?",
+      "What do we use to train a model?"
+    ]
+  },
+  {
+    "question": "What are features and labels in Machine Learning?",
+    "answer": "Features are the input information a model uses to learn or make predictions. A label is the correct target or answer the model is trained to predict in a supervised learning task. For example, house size can be a feature and house price can be the label.",
+    "keywords": [
+      "input variables",
+      "target variable",
+      "features labels",
+      "dependent variable"
+    ],
+    "examples": [
+      "Difference between feature and label",
+      "What is a target in ML?"
+    ]
+  },
+  {
+    "question": "What is supervised learning?",
+    "answer": "Supervised learning trains a model using labeled examples. Each training example contains input data and its correct answer. The model learns the relationship and then predicts labels or values for new inputs. Classification and regression are common supervised tasks.",
+    "keywords": [
+      "labeled data",
+      "classification",
+      "regression",
+      "supervised machine learning"
+    ],
+    "examples": [
+      "Explain supervised ML",
+      "What is learning with labels?"
+    ]
+  },
+  {
+    "question": "What is unsupervised learning?",
+    "answer": "Unsupervised learning works with data that does not have supplied labels. The algorithm looks for structure or patterns, such as groups of similar data points. Clustering and dimensionality reduction are common examples.",
+    "keywords": [
+      "unlabeled data",
+      "clustering",
+      "pattern discovery",
+      "unsupervised machine learning"
+    ],
+    "examples": [
+      "Explain unsupervised learning",
+      "What is learning without labels?"
+    ]
+  },
+  {
+    "question": "What is reinforcement learning?",
+    "answer": "Reinforcement Learning is a learning approach in which an agent interacts with an environment, takes actions, and receives rewards or penalties. It learns a strategy, called a policy, that aims to maximize the total reward over time.",
+    "keywords": [
+      "agent",
+      "environment",
+      "reward",
+      "policy",
+      "reinforcement machine learning"
+    ],
+    "examples": [
+      "Explain reward based learning",
+      "What is an agent in RL?"
+    ]
+  },
+  {
+    "question": "What is classification?",
+    "answer": "Classification is a supervised learning task that predicts a category or class. Examples include classifying an email as spam or not spam, or identifying an image as a cat or a dog.",
+    "keywords": [
+      "categorical prediction",
+      "classes",
+      "spam detection"
+    ],
+    "examples": [
+      "What is a classification model?",
+      "Give an example of classification"
+    ]
+  },
+  {
+    "question": "What is regression?",
+    "answer": "Regression is a supervised learning task that predicts a continuous numerical value. Examples include predicting house prices, temperature, or sales. Linear regression is one commonly used regression algorithm.",
+    "keywords": [
+      "continuous value prediction",
+      "numerical prediction",
+      "linear regression"
+    ],
+    "examples": [
+      "Explain regression",
+      "How is regression different from classification?"
+    ]
+  },
+  {
+    "question": "What is a neural network?",
+    "answer": "A neural network is a machine learning model inspired by how connected neurons are organized. It contains layers of artificial neurons that receive inputs, apply weights and activation functions, and pass information forward to produce an output.",
+    "keywords": [
+      "artificial neurons",
+      "input hidden output layers",
+      "neural network meaning"
+    ],
+    "examples": [
+      "Explain neural networks simply",
+      "What are neurons in AI?"
+    ]
+  },
+  {
+    "question": "What is a neuron or perceptron?",
+    "answer": "An artificial neuron receives input values, multiplies them by weights, adds a bias, and applies an activation function. A perceptron is a simple type of artificial neuron commonly used to explain basic neural network learning.",
+    "keywords": [
+      "perceptron",
+      "weights",
+      "bias",
+      "activation function",
+      "artificial neuron"
+    ],
+    "examples": [
+      "What is a perceptron?",
+      "How does an artificial neuron work?"
+    ]
+  },
+  {
+    "question": "What are weights and bias in a neural network?",
+    "answer": "Weights control how strongly each input affects a neuron. Bias is an additional learnable value that shifts the neuron's activation. During training, a learning algorithm adjusts weights and biases to reduce prediction error.",
+    "keywords": [
+      "neuron parameters",
+      "weight adjustment",
+      "bias term"
+    ],
+    "examples": [
+      "Explain weights and bias",
+      "Why do neural networks need bias?"
+    ]
+  },
+  {
+    "question": "What is an activation function?",
+    "answer": "An activation function transforms a neuron's weighted input into its output. It helps a neural network learn non-linear relationships. Common examples include ReLU, sigmoid, and tanh.",
+    "keywords": [
+      "ReLU",
+      "sigmoid",
+      "tanh",
+      "non linearity"
+    ],
+    "examples": [
+      "Why activation function is used?",
+      "Name common activation functions"
+    ]
+  },
+  {
+    "question": "What is overfitting?",
+    "answer": "Overfitting happens when a model learns the training data too closely, including noise or accidental details. It performs well on training examples but poorly on new, unseen data. More representative data, regularization, and simpler models can help reduce it.",
+    "keywords": [
+      "poor generalization",
+      "training accuracy",
+      "test data",
+      "overfit"
+    ],
+    "examples": [
+      "Explain overfitting in ML",
+      "Why does a model fail on new data?"
+    ]
+  },
+  {
+    "question": "What is underfitting?",
+    "answer": "Underfitting occurs when a model is too simple or has not learned enough from the data. It performs poorly on both training data and new data. A more suitable model or better training may help.",
+    "keywords": [
+      "model too simple",
+      "high bias",
+      "underfit"
+    ],
+    "examples": [
+      "Explain underfitting",
+      "What if a model does not learn patterns?"
+    ]
+  },
+  {
+    "question": "What is the difference between training, validation, and test data?",
+    "answer": "Training data is used to fit the model. Validation data helps compare models and tune settings during development. Test data is held aside to estimate how well the final model performs on unseen examples.",
+    "keywords": [
+      "train validation test split",
+      "dataset split",
+      "model evaluation"
+    ],
+    "examples": [
+      "Explain train test split",
+      "Why do we need validation data?"
+    ]
+  },
+  {
+    "question": "What is a confusion matrix?",
+    "answer": "A confusion matrix is a table that compares a classification model's predictions with the actual classes. In binary classification, it summarizes true positives, true negatives, false positives, and false negatives.",
+    "keywords": [
+      "TP TN FP FN",
+      "classification evaluation",
+      "prediction table"
+    ],
+    "examples": [
+      "Explain confusion matrix",
+      "What are true positive and false positive?"
+    ]
+  },
+  {
+    "question": "What is accuracy?",
+    "answer": "Accuracy is the proportion of all predictions that are correct. It is calculated as (true positives + true negatives) divided by the total number of predictions. Accuracy can be misleading when classes are very imbalanced, so other metrics may also be needed.",
+    "keywords": [
+      "correct predictions",
+      "classification metric",
+      "model accuracy formula"
+    ],
+    "examples": [
+      "How to calculate accuracy?",
+      "What does model accuracy mean?"
+    ]
+  },
+  {
+    "question": "What is precision?",
+    "answer": "Precision measures how many examples predicted as positive are actually positive. It is calculated as true positives divided by (true positives + false positives). It is useful when false positive predictions are costly.",
+    "keywords": [
+      "positive predictive value",
+      "TP divided by TP plus FP"
+    ],
+    "examples": [
+      "Explain precision in machine learning",
+      "What is the precision formula?"
+    ]
+  },
+  {
+    "question": "What is recall?",
+    "answer": "Recall measures how many of all actual positive examples the model successfully identifies. It is calculated as true positives divided by (true positives + false negatives). It is useful when missing a positive case is costly.",
+    "keywords": [
+      "sensitivity",
+      "true positive rate",
+      "TP divided by TP plus FN"
+    ],
+    "examples": [
+      "Explain recall",
+      "What is sensitivity in classification?"
+    ]
+  },
+  {
+    "question": "What is the F1 score?",
+    "answer": "The F1 score is the harmonic mean of precision and recall. It combines both metrics into one score and can be useful when classes are imbalanced. F1 = 2 × (precision × recall) / (precision + recall), when the denominator is non-zero.",
+    "keywords": [
+      "harmonic mean",
+      "precision recall balance",
+      "F1 metric"
+    ],
+    "examples": [
+      "Give the F1 score formula",
+      "Why is F1 used?"
+    ]
+  },
+  {
+    "question": "What is NLP?",
+    "answer": "Natural Language Processing (NLP) is a field of AI that helps computers work with human language. Common NLP tasks include text classification, translation, sentiment analysis, question answering, and summarization.",
+    "keywords": [
+      "natural language processing",
+      "text processing",
+      "human language"
+    ],
+    "examples": [
+      "What does NLP stand for?",
+      "Explain natural language processing"
+    ]
+  },
+  {
+    "question": "What is tokenization?",
+    "answer": "Tokenization is the process of splitting text into smaller units called tokens. Tokens can be words, subwords, or characters. It is a common preprocessing step in many NLP systems.",
+    "keywords": [
+      "split text",
+      "tokens",
+      "word tokenization"
+    ],
+    "examples": [
+      "Explain tokenization",
+      "How is text split in NLP?"
+    ]
+  },
+  {
+    "question": "What is text preprocessing?",
+    "answer": "Text preprocessing prepares raw text for analysis. Common steps include converting text to lowercase, removing unwanted punctuation, tokenizing, removing stop words, and sometimes stemming or lemmatization.",
+    "keywords": [
+      "cleaning text",
+      "normalization",
+      "stop word removal",
+      "stemming",
+      "lemmatization"
+    ],
+    "examples": [
+      "How do we clean text for NLP?",
+      "What are NLP preprocessing steps?"
+    ]
+  },
+  {
+    "question": "What are stop words?",
+    "answer": "Stop words are common words that are often removed during text processing because they may contribute little to a particular search or text-analysis task. Examples in English can include 'the', 'is', and 'and'. Whether to remove them depends on the application.",
+    "keywords": [
+      "common words",
+      "remove words in NLP"
+    ],
+    "examples": [
+      "Give examples of stop words",
+      "Why remove stop words?"
+    ]
+  },
+  {
+    "question": "What is TF-IDF?",
+    "answer": "TF-IDF stands for Term Frequency–Inverse Document Frequency. It gives a word a higher weight when it is important in one document but less common across the full collection. It is often used to turn text into numerical vectors for information retrieval.",
+    "keywords": [
+      "term frequency inverse document frequency",
+      "text vectorization",
+      "word importance"
+    ],
+    "examples": [
+      "Explain TF IDF simply",
+      "What does TF-IDF mean?"
+    ]
+  },
+  {
+    "question": "What is cosine similarity?",
+    "answer": "Cosine similarity measures how similar two vectors are by comparing the angle between them. In text search, it can compare TF-IDF vectors for a user's question and stored FAQ text. A higher score means the text is more similar in this vector space; it is not a probability that an answer is correct.",
+    "keywords": [
+      "similarity score",
+      "angle between vectors",
+      "text matching",
+      "cosine distance"
+    ],
+    "examples": [
+      "How does cosine similarity work?",
+      "How does the chatbot find a matching FAQ?"
+    ]
+  },
+  {
+    "question": "What is generative AI?",
+    "answer": "Generative AI refers to AI systems that create new content, such as text, images, audio, video, or code, based on patterns learned from data. A text chatbot or an image-generation model can be an example.",
+    "keywords": [
+      "content generation",
+      "AI generated text images audio",
+      "GenAI"
+    ],
+    "examples": [
+      "Explain generative artificial intelligence",
+      "What can GenAI create?"
+    ]
+  },
+  {
+    "question": "What is a large language model (LLM)?",
+    "answer": "A Large Language Model is a neural network trained on large amounts of text to process and generate language. LLMs can perform tasks such as answering questions, summarizing, translating, and drafting text. Their outputs can still be incorrect, so important information should be checked.",
+    "keywords": [
+      "LLM",
+      "language model",
+      "text generation model"
+    ],
+    "examples": [
+      "What is an LLM?",
+      "How do language models work?"
+    ]
+  },
+  {
+    "question": "What is a chatbot?",
+    "answer": "A chatbot is a software application that interacts with users through conversation. It may follow fixed rules, retrieve answers from a knowledge base, or use machine learning and language models to generate responses.",
+    "keywords": [
+      "conversational software",
+      "virtual assistant",
+      "chat system"
+    ],
+    "examples": [
+      "Define chatbot",
+      "How does a chatbot work?"
+    ]
+  },
+  {
+    "question": "What is data cleaning?",
+    "answer": "Data cleaning is the process of finding and handling problems in a dataset, such as missing values, duplicate records, inconsistent formats, or incorrect entries. Clean data helps analysis and model training become more reliable.",
+    "keywords": [
+      "missing values",
+      "duplicates",
+      "data quality",
+      "preprocessing dataset"
+    ],
+    "examples": [
+      "Why clean data?",
+      "What are common data cleaning steps?"
+    ]
+  },
+  {
+    "question": "What is model training?",
+    "answer": "Model training is the process of showing a machine learning algorithm training data and adjusting the model's parameters so its predictions improve according to a chosen objective or loss function.",
+    "keywords": [
+      "fit model",
+      "learn parameters",
+      "training process"
+    ],
+    "examples": [
+      "How is an ML model trained?",
+      "What happens during training?"
+    ]
+  },
+  {
+    "question": "What is an epoch in Machine Learning?",
+    "answer": "An epoch is one complete pass through the entire training dataset during model training. Training often uses multiple epochs so the model can gradually improve its parameters.",
+    "keywords": [
+      "training pass",
+      "epochs neural network"
+    ],
+    "examples": [
+      "Define epoch",
+      "What does 10 epochs mean?"
+    ]
+  },
+  {
+    "question": "What is a loss function?",
+    "answer": "A loss function measures how far a model's prediction is from the desired answer. Training algorithms use the loss to guide parameter updates. The appropriate loss function depends on the task, such as regression or classification.",
+    "keywords": [
+      "prediction error",
+      "objective function",
+      "cost function"
+    ],
+    "examples": [
+      "Explain loss in ML",
+      "Why do neural networks use a loss function?"
+    ]
+  },
+  {
+    "question": "What is gradient descent?",
+    "answer": "Gradient Descent is an optimization method that updates model parameters in the direction that reduces the loss. The learning rate controls the size of each update. It is widely used to train machine learning models.",
+    "keywords": [
+      "optimization",
+      "learning rate",
+      "minimize loss",
+      "parameter update"
+    ],
+    "examples": [
+      "Explain gradient descent simply",
+      "How are weights updated during training?"
+    ]
+  },
+  {
+    "question": "What is responsible AI?",
+    "answer": "Responsible AI means designing, developing, and using AI with attention to fairness, privacy, safety, transparency, accountability, and the effects on people. AI systems should be evaluated for limitations and potential harms.",
+    "keywords": [
+      "AI ethics",
+      "fairness privacy safety",
+      "ethical AI"
+    ],
+    "examples": [
+      "What is ethical AI?",
+      "Why is responsible AI important?"
+    ]
+  },
+  {
+    "question": "What are some applications of AI?",
+    "answer": "AI is used in many areas, including healthcare support, translation, recommendation systems, fraud detection, image recognition, speech assistants, education tools, robotics, and transportation. Each application should be evaluated for accuracy, safety, and fairness.",
+    "keywords": [
+      "uses of AI",
+      "AI real world examples",
+      "AI applications"
+    ],
+    "examples": [
+      "Where is AI used?",
+      "Give real life examples of artificial intelligence"
+    ]
+  },
+  {
+    "question": "What is a hyperparameter?",
+    "answer": "A hyperparameter is a setting chosen before or during model training that controls how the learning process works. Examples include learning rate, batch size, number of epochs, and the number of trees in a random forest. Hyperparameters are commonly selected using validation data.",
+    "keywords": [
+      "learning rate",
+      "batch size",
+      "epochs",
+      "model settings",
+      "hyperparameter tuning"
+    ],
+    "examples": [
+      "Explain hyperparameters",
+      "What is the difference between a parameter and a hyperparameter?"
+    ]
+  }
+]
